@@ -1,0 +1,11 @@
+# text = Ich glaube, dass die Kommission handeln muss.
+1	Ich	ich	PRON	_	_	2	nsubj	_	_
+2	glaube	glauben	VERB	_	_	0	root	_	_
+3	,	,	PUNCT	_	_	7	punct	_	_
+4	dass	dass	SCONJ	_	_	7	mark	_	_
+5	die	der	DET	_	_	6	det	_	_
+6	Kommission	Kommission	NOUN	_	_	7	nsubj	_	_
+7	handeln	handeln	VERB	_	_	2	ccomp	_	_
+8	muss	müssen	AUX	_	_	7	aux	_	_
+9	.	.	PUNCT	_	_	2	punct	_	_
+

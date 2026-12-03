@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "speechprofile"
+version = "0.1.0"
+description = "Mechanical, theory-linked evaluation of practice speeches for interpreter training (generated vs authentic)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["numpy", "scipy", "pandas", "wordfreq>=3", "pyphen"]
+
+[project.optional-dependencies]
+parse = ["stanza"]
+lm = ["torch", "transformers"]
+audio = ["praat-parselmouth"]
+cjk = ["wordfreq[cjk]"]
+test = ["pytest"]
+
+[project.scripts]
+speechprofile = "speechprofile.cli:main"
+
+[tool.setuptools]
+packages = ["speechprofile", "speechprofile.backends", "speechprofile.resources"]
+
+[tool.setuptools.package-data]
+"speechprofile.resources" = ["*.json"]

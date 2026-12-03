@@ -1,0 +1,18 @@
+# text = The committee that we created adopted the report.
+1	The	the	DET	_	_	2	det	_	_
+2	committee	committee	NOUN	_	_	6	nsubj	_	_
+3	that	that	PRON	_	_	5	obj	_	_
+4	we	we	PRON	_	_	5	nsubj	_	_
+5	created	create	VERB	_	_	2	acl:relcl	_	_
+6	adopted	adopt	VERB	_	_	0	root	_	_
+7	the	the	DET	_	_	8	det	_	_
+8	report	report	NOUN	_	_	6	obj	_	_
+9	.	.	PUNCT	_	_	6	punct	_	_
+
+# text = Angela Merkel visited Paris.
+1	Angela	Angela	PROPN	_	_	3	nsubj	_	_
+2	Merkel	Merkel	PROPN	_	_	1	flat	_	_
+3	visited	visit	VERB	_	_	0	root	_	_
+4	Paris	Paris	PROPN	_	_	3	obj	_	_
+5	.	.	PUNCT	_	_	3	punct	_	_
+
