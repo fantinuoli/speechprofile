@@ -2,6 +2,8 @@
 
 **Mechanical, theory-linked evaluation of practice speeches for interpreter training.**
 
+Repository: https://github.com/fantinuoli/speechprofile
+
 `speechprofile` computes 49 transparent indicators for speeches (generated or authentic) and runs the analyses needed to check whether AI-generated practice speeches are *controllable*, *genre-authentic* and *deliverable*: the three properties of the pedagogically suitable practice speech defined in the accompanying paper. No model is trained. Every indicator is a counting rule, a lookup in a frequency list, a computation on a Universal Dependencies parse, a score from an existing language model, or a validated LLM annotation, and every indicator is linked to the literature that motivates it.
 
 > Status: research software, v0.1. Lexical resources are provided for EN, DE, FR, ES and IT. Other languages work for all measures except the lexicon-based ones, and can be added with a JSON file (see *Adding a language*).
